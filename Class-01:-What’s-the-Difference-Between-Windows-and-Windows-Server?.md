@@ -6,3 +6,4 @@
 * Windows server still uses internet explorer, and has extreme security measures in place to prevent downloading nefarious content.
 * You cannot sign into Windows server using a Microsoft account.
 * You can completely disable updates on Windows Server.
+* Windows 10 is designed to more comfortably suit the common user. You can customize the features to your liking, and there are several "usability" features such as Cortana.
