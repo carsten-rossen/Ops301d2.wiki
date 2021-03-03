@@ -6,10 +6,10 @@
   * Active Directory Federation Services (AD FS) – for sharing identity and access management information across organizations and enterprises.
   * Active Directory Rights Management Services (AD RMS) – for information rights management (controlling access permissions to documents, workbooks, presentations, etc.)
 * And now some fundamental AD features
-  *A schema that defines the classes of objects and attributes contained in the directory.
-  *A global catalog that contains detailed information about every object in the directory.
-  *A query and index mechanism that allows users, administrators, and applications to efficiently find directory information.
-  *A replication service that disseminates directory data across the network.
+  * A schema that defines the classes of objects and attributes contained in the directory.
+  * A global catalog that contains detailed information about every object in the directory.
+  * A query and index mechanism that allows users, administrators, and applications to efficiently find directory information.
+  * A replication service that disseminates directory data across the network.
 
 
 https://www.cyberark.com/what-is/active-directory/
