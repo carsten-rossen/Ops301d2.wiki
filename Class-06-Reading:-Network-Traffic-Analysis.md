@@ -24,4 +24,19 @@
   * Troubleshoot network problems
   * Support the creation of virtualized networks
 
+
+* Wireshark is a network packet capture tool (more specifically, a network protocol analyzer).
+  * also referred to as a 'packet sniffer'
+* a packet is a discrete unit of data in a typical ethernet network.
+* Wireshark does three things
+  1. packet capture
+  2. filtering
+  3. visualization
+* Wireshark is an exploratory tool, and consists mainly of the user digging around to see what they can find.
+* Wireshark is used to trace connections, and identify and view bursts of network traffic.
+  * it is used to troubleshoot networks with performance issues
+* Wireshark requires a strong understanding of network protocols.
+
+
 https://www.comptia.org/blog/layers-2-and-3-osi-model
+https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it
