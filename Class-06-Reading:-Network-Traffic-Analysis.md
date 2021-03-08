@@ -15,4 +15,13 @@
   1. MAC
   2. data link
 * a portion of an IP address is allocated for both network and host identification
+* CompTIA Network+ skills:
+  * Design and implement functional networks
+  * Configure, manage and maintain essential network devices
+  * Use devices such as switches and routers to segment network traffic and create resilient networks
+  * Identify benefits and drawbacks of existing network configurations
+  * Implement network security, standards and protocols
+  * Troubleshoot network problems
+  * Support the creation of virtualized networks
+
 https://www.comptia.org/blog/layers-2-and-3-osi-model
