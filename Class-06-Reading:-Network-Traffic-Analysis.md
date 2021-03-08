@@ -36,7 +36,7 @@
 * Wireshark is used to trace connections, and identify and view bursts of network traffic.
   * it is used to troubleshoot networks with performance issues
 * Wireshark requires a strong understanding of network protocols.
-
+* TLS: transport layer security
 
 https://www.comptia.org/blog/layers-2-and-3-osi-model
 https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it
