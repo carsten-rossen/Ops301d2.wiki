@@ -14,5 +14,5 @@
 * Layer 2 (data link) is split into two parts
   1. MAC
   2. data link
-
+* a portion of an IP address is allocated for both network and host identification
 https://www.comptia.org/blog/layers-2-and-3-osi-model
