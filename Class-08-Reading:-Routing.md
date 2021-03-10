@@ -10,5 +10,7 @@
 * Types of network modes (in the dropdown menu for each adapter in VBox settings:
   1. Not attached: like unplugging your ethernet
   2. NAT: Uses the physical network adapter of the VBox host as an external network interface
+  3. NAT Network: VBox creates a virtual switch which then routes to the VM.
+  4. Bridged adapter: routes from physical NIC
 
 https://www.nakivo.com/blog/virtualbox-network-setting-guide/
