@@ -12,5 +12,7 @@
   2. NAT: Uses the physical network adapter of the VBox host as an external network interface
   3. NAT Network: VBox creates a virtual switch which then routes to the VM.
   4. Bridged adapter: routes from physical NIC
+  5. Internal Network: routes from a VM to a virtual switch, which then routes to the VMs
+  6. Host-only: routes from a virtual network adapter
 
 https://www.nakivo.com/blog/virtualbox-network-setting-guide/
