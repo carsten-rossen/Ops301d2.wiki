@@ -7,5 +7,8 @@
   4. Intel PRO/1000 T Server
   5. Intel PRO/1000 MT Server
   6. Paravirtualized Network Adapter
+* Types of network modes (in the dropdown menu for each adapter in VBox settings:
+  1. Not attached: like unplugging your ethernet
+  2. NAT: Uses the physical network adapter of the VBox host as an external network interface
 
 https://www.nakivo.com/blog/virtualbox-network-setting-guide/
