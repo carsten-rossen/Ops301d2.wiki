@@ -31,3 +31,5 @@ https://www.comptia.org/blog/security-awareness-training-network-segmentation
 * IDS/IPS: Intrusion Detection/Prevention System
   * allow these tools to monitor both internal and external systems
 * the only companies that don't need network segmentation are those who operate entirely with SaaS, or those who operate entirely offline (no IT services required)
+* without network segmentation, malicious actors can move laterally through your entire network
+* network segmentation is more costly and time-consuming, but the benefits are staggering
