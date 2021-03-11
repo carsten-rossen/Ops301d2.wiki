@@ -16,3 +16,4 @@ https://www.comptia.org/blog/security-awareness-training-network-segmentation
   * limits access privileges
   * protects network from "widespread cyberattacks"
   * increases network performance (less users in each zone)
+* if your systems are separated, then a breach on one system does not mean a breach on every system
