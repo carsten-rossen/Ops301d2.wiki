@@ -16,6 +16,9 @@ https://www.comptia.org/blog/security-awareness-training-network-segmentation
   * limits access privileges
   * protects network from "widespread cyberattacks"
   * increases network performance (less users in each zone)
+  * improved access control for internal and external network security
+  * better analytics around network monitoring, access, and devices
+  * endpoint device protection
 * if your systems are separated, then a breach on one system does not mean a breach on every system
 * most cybercriminals like to look for easy targets, which means they will likely move on when they experience network segmentation
 * types of network zones:
