@@ -12,3 +12,7 @@ https://www.comptia.org/blog/security-awareness-training-network-segmentation
 
 * network segmentation "discourages lazy threat actors"
 * network segmentation is when "different parts of a computer network, or network zones, are separated by devices like bridges, switches and routers"
+* benefits of network segmentation:
+  * limits access privileges
+  * protects network from "widespread cyberattacks"
+  * increases network performance (less users in each zone)
