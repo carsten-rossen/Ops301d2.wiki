@@ -25,4 +25,6 @@ https://www.comptia.org/blog/security-awareness-training-network-segmentation
   * IT workstations: used for testing; non-administrative
   * servers by department: limits the spread of malware
   * VoIP/communications: boosts performance; common attack surface
-  * 
+  * traditional physical security: cameras, ID scanners, etc.
+  * industrial control systems: systems like HVAC
+  * customer databases
