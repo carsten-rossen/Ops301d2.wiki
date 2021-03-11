@@ -18,3 +18,9 @@ https://www.comptia.org/blog/security-awareness-training-network-segmentation
   * increases network performance (less users in each zone)
 * if your systems are separated, then a breach on one system does not mean a breach on every system
 * most cybercriminals like to look for easy targets, which means they will likely move on when they experience network segmentation
+* types of network zones:
+  * users
+  * screened subnet: websites and other internet accessible resources
+  * guest network
+  * IT workstations: used for testing; non-administrative
+  * servers by department
