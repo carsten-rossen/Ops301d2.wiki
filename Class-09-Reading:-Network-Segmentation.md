@@ -7,4 +7,8 @@ https://medium.com/@acropoiesis/cidr-block-notation-explained-in-2-minutes-1010e
 * the larger the mask, the smaller the range
   * view this [CIDR calculator](http://www.subnet-calculator.com/cidr.php)
 
+
 https://www.comptia.org/blog/security-awareness-training-network-segmentation
+
+* network segmentation "discourages lazy threat actors"
+* network segmentation is when "different parts of a computer network, or network zones, are separated by devices like bridges, switches and routers"
