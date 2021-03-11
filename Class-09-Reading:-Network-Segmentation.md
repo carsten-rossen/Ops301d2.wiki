@@ -23,4 +23,6 @@ https://www.comptia.org/blog/security-awareness-training-network-segmentation
   * screened subnet: websites and other internet accessible resources
   * guest network
   * IT workstations: used for testing; non-administrative
-  * servers by department
+  * servers by department: limits the spread of malware
+  * VoIP/communications: boosts performance; common attack surface
+  * 
