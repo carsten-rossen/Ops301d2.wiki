@@ -17,3 +17,4 @@ https://www.comptia.org/blog/security-awareness-training-network-segmentation
   * protects network from "widespread cyberattacks"
   * increases network performance (less users in each zone)
 * if your systems are separated, then a breach on one system does not mean a breach on every system
+* most cybercriminals like to look for easy targets, which means they will likely move on when they experience network segmentation
