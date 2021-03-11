@@ -3,3 +3,6 @@ https://medium.com/@acropoiesis/cidr-block-notation-explained-in-2-minutes-1010e
 * CIDR block: range of IP addresses
   * represented with CIDR notation
   * too large and it's wasteful, too small and you won't have enough IPs to fit your needs
+* a CIDR block looks like 10.0.0.0/16, where '16' is the 'mask'
+* the larger the mask, the smaller the range
+  * view this [CIDR calculator](http://www.subnet-calculator.com/cidr.php)
