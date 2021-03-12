@@ -1,0 +1,3 @@
+* VPN: Virtual Private Network
+* site-to-site VPN: connection set up between multiple networks
+  * keeps company data private and protected
