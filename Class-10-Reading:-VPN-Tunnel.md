@@ -1,3 +1,5 @@
+https://www.fortinet.com/fr/resources/cyberglossary/what-is-site-to-site-vpn
+
 * VPN: Virtual Private Network
 * site-to-site VPN: connection set up between multiple networks
   * keeps company data private and protected
