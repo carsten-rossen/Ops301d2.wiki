@@ -5,3 +5,4 @@
 * ICMP: Internet Control Message Protocol
 * Inside address: address that must be translated
 * Outside address: network address 
+https://media.geeksforgeeks.org/wp-content/uploads/stati1c.png
