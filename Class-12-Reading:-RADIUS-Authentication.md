@@ -8,3 +8,9 @@ https://www.geeksforgeeks.org/computer-network-aaa-authentication-authorization-
 * AAA implementation:
   * local database
   * ACS server (more common method)
+
+
+https://wiki.freeradius.org/guide/Concepts
+
+This article provides links to RADIUS, and talks about the AAA process in RADIUS.
+* RADIUS: Remote Authentication Dial In User Service
