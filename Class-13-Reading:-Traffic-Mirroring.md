@@ -3,4 +3,11 @@ https://accedian.com/blog/capture-network-traffic-span-vs-tap/
 * SPAN: port mirroring
   * forwarding copies of network traffic to the monitoring device
   * must set source ports and destination ports
+* benefits of port mirroring (SPAN)
+  * inexpensive
+  * can capture several ports at once
+  * can be remotely configured
+* cons of port mirroring (SPAN)
+  * requires a lot of CPU power
+  * risk of not receiving data or dropping traffic
 * TAP: Terminal Access Point
